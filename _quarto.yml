@@ -14,5 +14,5 @@ format:
     toc: true
     toc-title: Contenido
     toc-location: right
-    embed-resources: true
+    embed-resources: false
     smooth-scroll: true
