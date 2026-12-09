@@ -1,0 +1,322 @@
+
+---
+lang: es
+pagetitle: "Daniel Colado Torán | CV y portfolio"
+---
+
+:::: {.content-visible when-format="html"}
+
+<div class="site-title">Daniel Colado Torán</div>
+
+<div class="site-subtitle">Análisis de datos · Investigación social y política</div>
+
+::: {.hero-box}
+
+<div class="hero-intro">
+Politólogo y analista de datos especializado en investigación social, opinión pública y comportamiento electoral. Combino metodología cuantitativa, programación en R y visualización de datos para transformar información compleja en análisis rigurosos y accesibles.
+</div>
+
+<div class="meta-line">
+Madrid, España
+</div>
+
+
+<div class="links-line">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=danicolado95@gmail.com" target="_blank" rel="noopener">
+<img class="social-icon" src="https://cdn.simpleicons.org/gmail/EA4335" alt=""> Gmail
+</a>
+<a href="https://github.com/danicolado95" target="_blank" rel="noopener">
+<i class="bi bi-github"></i> GitHub
+</a>
+<a href="https://x.com/DaniColado" target="_blank" rel="noopener">
+<i class="bi bi-twitter-x"></i> Twitter / X
+</a>
+</div>
+
+
+<div class="actions-line">
+<a href="index.pdf" class="download-btn"><i class="bi bi-download"></i> Descargar CV en PDF</a>
+<a href="https://danicolado95.github.io/observatorio-electoral/" class="secondary-btn">Ver Atlas Electoral <i class="bi bi-arrow-up-right"></i></a>
+</div>
+
+:::
+
+::::
+
+::: {.content-visible when-format="typst"}
+
+# Daniel Colado Torán
+
+**Análisis de datos · Investigación social y política**
+
+Madrid, España · [danicolado95@gmail.com](mailto:danicolado95@gmail.com)
+
+[GitHub](https://github.com/danicolado95) ·
+[Twitter / X](https://x.com/DaniColado)
+
+## Perfil profesional
+
+Politólogo y analista de datos especializado en investigación
+social, opinión pública y comportamiento electoral. Combino
+metodología cuantitativa, programación en R y visualización
+de datos para desarrollar análisis rigurosos y reproducibles.
+
+:::
+
+## Proyectos y portfolio
+
+::: {.content-visible when-format="html"}
+
+Una selección de proyectos propios centrados en investigación
+social, análisis electoral, integración de datos y comunicación
+pública.
+
+:::
+
+:::: {.content-visible when-format="html"}
+
+::: {.project-card}
+
+<div class="project-tag">Proyecto independiente · 2026–Actualidad</div>
+
+### Atlas Electoral
+
+<div class="project-role">Creador y desarrollador</div>
+
+Observatorio electoral independiente de acceso público orientado
+al análisis de encuestas, resultados electorales y comportamiento
+político en España.
+
+[![Atlas Electoral — Visualización interactiva de datos electorales](assets/atlas-electoral.png){width=100% .atlas-preview}](https://danicolado95.github.io/observatorio-electoral/)
+
+- Desarrollo de mapas interactivos y visualizaciones demoscópicas.
+- Integración y tratamiento de más de 500 sondeos electorales.
+- Análisis de microdatos del CIS y aplicación de ponderaciones en R.
+- Automatización de actualizaciones mediante GitHub Actions.
+
+<div class="project-links">
+<a href="https://github.com/danicolado95/observatorio-electoral"><i class="bi bi-github"></i> Código fuente</a>
+</div>
+
+:::
+
+::::
+
+::: {.content-visible when-format="typst"}
+
+### Atlas Electoral
+
+**Creador y desarrollador** | 2026–Actualidad
+
+- Observatorio electoral con mapas interactivos y radar demoscópico.
+- Integración y tratamiento de más de 500 sondeos electorales.
+- Análisis de microdatos del CIS y ponderaciones en R.
+- Automatización de actualizaciones mediante GitHub Actions.
+
+[Visitar Atlas Electoral](https://danicolado95.github.io/observatorio-electoral/) ·
+[Código fuente](https://github.com/danicolado95/observatorio-electoral)
+
+:::
+
+:::: {.content-visible when-format="html"}
+
+::: {.project-card}
+
+<div class="project-tag">Investigación independiente · 2026</div>
+
+### Especial electoral 29N
+
+<div class="project-role">Investigación y análisis de datos · En desarrollo</div>
+
+Proyecto de investigación centrado en la evolución de la
+participación electoral, el comportamiento político y sus
+dinámicas territoriales y sociodemográficas.
+
+- Construcción de series históricas electorales desde 1977.
+- Análisis territorial a escala nacional, provincial, municipal
+  y de sección censal.
+- Integración de resultados electorales y datos sociodemográficos.
+- Limpieza, armonización y validación de fuentes oficiales.
+- Elaboración de gráficos y análisis reproducibles en R.
+
+:::
+
+::::
+
+::: {.content-visible when-format="typst"}
+
+### Especial electoral 29N
+
+**Investigación independiente** | 2026–En desarrollo
+
+- Series históricas electorales desde 1977 y análisis territorial
+  de la participación.
+- Integración de datos electorales y sociodemográficos,
+  validación de fuentes y visualización en R.
+
+:::
+
+:::: {.content-visible when-format="html"}
+
+::: {.project-card}
+
+<div class="project-tag">Investigación académica · 2023</div>
+
+### Servicios públicos y comportamiento electoral
+
+<div class="project-role">Trabajo Fin de Máster · Universidad Carlos III de Madrid</div>
+
+*Comportamiento electoral y voto: el cierre de los centros
+de salud en la Comunidad de Madrid.*
+
+Investigación cuantitativa sobre la relación entre el cierre
+de centros sanitarios y la variación del voto en las elecciones
+autonómicas madrileñas de 2021 y 2023.
+
+- Diseño de investigación y formulación de hipótesis.
+- Integración de datos del CIS, el Ministerio del Interior
+  y la Consejería de Sanidad.
+- Construcción de una base de datos a escala de mesa electoral
+  en 13 municipios madrileños.
+- Aplicación de seis modelos de regresión lineal sobre más
+  de 4.700 observaciones.
+- Interpretación estadística y visualización de resultados.
+
+**Tutor:** Lluís Orriols Galve.
+
+:::
+
+::::
+
+::: {.content-visible when-format="typst"}
+
+### Servicios públicos y comportamiento electoral
+
+**Trabajo Fin de Máster · UC3M** | 2023
+
+- Integración de datos electorales, sanitarios y de opinión
+  pública en 13 municipios.
+- Seis modelos de regresión lineal sobre más de 4.700
+  observaciones.
+
+:::
+
+## Formación académica
+
+**Máster en Análisis Político y Electoral** | 2022–2023
+
+Universidad Carlos III de Madrid (UC3M).
+
+**Grado en Ciencias Políticas** | 2015–2019
+
+Universidad Complutense de Madrid (UCM).
+
+## Competencias técnicas
+
+::::: {.content-visible when-format="html"}
+
+:::: {.skills-grid}
+
+::: {.skill-box}
+**Programación y datos**
+
+R, RStudio, tidyverse y Excel.
+:::
+
+::: {.skill-box}
+**Estadística**
+
+Regresión lineal, estadística descriptiva y contraste
+de hipótesis.
+:::
+
+::: {.skill-box}
+**Investigación social**
+
+Encuestas, microdatos, ponderaciones y opinión pública.
+:::
+
+::: {.skill-box}
+**Visualización**
+
+ggplot2, Datawrapper y cartografía electoral.
+:::
+
+::: {.skill-box}
+**Gestión y publicación**
+
+Git, GitHub, GitHub Pages y Quarto.
+:::
+
+::: {.skill-box}
+**Automatización**
+
+GitHub Actions y flujos de trabajo asistidos por IA.
+:::
+
+::::
+
+:::::
+
+::: {.content-visible when-format="typst"}
+
+- **Análisis y programación:** R, RStudio, tidyverse y Excel.
+- **Estadística:** regresión lineal y contraste de hipótesis.
+- **Investigación:** encuestas, microdatos y ponderaciones.
+- **Visualización:** ggplot2, Datawrapper y cartografía electoral.
+- **Publicación y automatización:** Git, GitHub, Quarto,
+  GitHub Actions y flujos de trabajo asistidos por IA.
+
+:::
+
+## Experiencia profesional
+
+**Mercadona · Atención al cliente** | 2023–Actualidad
+
+Gestión operativa, trabajo en equipo, aplicación de
+procedimientos y resolución de incidencias.
+
+**GAD3 · Encuestador** | Abril–Mayo 2023
+
+Trabajo de campo y recogida de información para las
+elecciones autonómicas y municipales del 28M.
+
+**Mundo Mayor TV · Prácticas de producción audiovisual** | 2015
+
+Redacción de artículos, elaboración de guiones y entrevistas,
+y gestión de redes sociales.
+
+## Formación complementaria e idiomas
+
+::: {.content-visible when-format="html"}
+
+**Curso de Iniciación a los flujos de trabajo con Inteligencia Artificial**
+
+Big School | 2025
+
+Aplicación de herramientas de inteligencia artificial al diseño
+de flujos de trabajo y la productividad.
+
+**Diploma-Certificado de Analista Internacional**
+
+LISA Institute | 2020
+
+Análisis geopolítico, relaciones internacionales, tendencias
+globales y comprensión de los factores que operan en la
+realidad social.
+
+**Idiomas**
+
+Español: nativo.
+
+Inglés: B2 (nivel estimado).
+
+:::
+
+::: {.content-visible when-format="typst"}
+
+- **Big School:** Iniciación a los flujos de trabajo con IA (2025).
+- **LISA Institute:** Diploma-Certificado de Analista Internacional (2020).
+- **Idiomas:** Español nativo · Inglés B2 (nivel estimado).
+
+:::
