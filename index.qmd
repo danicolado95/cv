@@ -31,6 +31,9 @@ Madrid, España
 <a href="https://x.com/DaniColado" target="_blank" rel="noopener">
 <i class="bi bi-twitter-x"></i> Twitter / X
 </a>
+<a href="https://www.linkedin.com/in/danielcolado95/" target="_blank" rel="noopener">
+  <i class="bi bi-linkedin"></i> LinkedIn
+</a>
 </div>
 
 
